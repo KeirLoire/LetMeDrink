@@ -10,5 +10,7 @@
 
 Tired of seeing your animals collapse from dehydration? Frustrated that a big water bowl can only serve one animal at a time? Say goodbye to those woes! With this mod, up to 6 animals can drink from a Water Trough simultaneously. Keep your colony thriving and hydrated!
 
+For a downed animal, place a filled Water Bowl next to its resting spot. It can drink without getting up.
+
 ## Prerequisites
 Requires Visual Studio with .NET Framework 4.8.0 SDK and .NET 10 SDK to compile the assemblies.
